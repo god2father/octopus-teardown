@@ -12,6 +12,12 @@
 
 `npm run pages` 会重新构建并把页面复制到 `docs/`（GitHub Pages 从 `main` 分支的 `/docs` 发布）。
 
+## 许可证
+
+本仓库不是全库 MIT。[项目 MIT 许可证及适用范围](LICENSES/MIT-ORIGINAL-CODE.md)仅覆盖机械章鱼和机械蜜蜂示例中本项目有权授权的原创源代码。自由高达相关代码和素材、模型、渲染、参考图、GIF、音频、第三方内容及 `docs/` 下的整包构建产物不纳入本项目的 MIT 授权；其中已有独立许可的内容仍按原许可处理。
+
+构建使用 [elvarofficial/teardown](https://github.com/elvarofficial/teardown)，其上游还包括 [whaleyxbt/claude-motion](https://github.com/whaleyxbt/claude-motion)。原版权及 MIT 声明见 [上游许可](LICENSES/teardown-MIT.txt)。其它依赖和素材按各自适用的条款处理。
+
 ## 运行
 
 ```bash
