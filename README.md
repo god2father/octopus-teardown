@@ -9,6 +9,8 @@
 - 25 秒影片版：https://god2father.github.io/octopus-teardown/film.html
 - 机械蜜蜂 Mellis HB-7 交互页面：https://god2father.github.io/octopus-teardown/bee.html
 - 机械蜜蜂 24 秒影片版：https://god2father.github.io/octopus-teardown/bee-film.html
+- 自由高达（Freedom）交互页面：https://god2father.github.io/octopus-teardown/freedom.html
+- 自由高达 35 秒影片版：https://god2father.github.io/octopus-teardown/freedom-film.html
 
 `npm run pages` 会重新构建并把页面复制到 `docs/`（GitHub Pages 从 `main` 分支的 `/docs` 发布）。
 
@@ -54,9 +56,9 @@ DISPLAY：`L` 标注 · `E` 爆炸图 · `J` 尾流 · `T` 转台 · 空格暂�
 ASSEMBLIES：`1` HERO · `2` OPTICS · `3` WING（快拆右前翼）· `4` LEG L2 · `5` THORAX（开胸壳）· `6` ABDOMEN（拉开腹甲）
 DISPLAY：`L` 标注 · `E` 爆炸图 · `M` 运动模糊 · `T` 转台 · 空格暂停 · 拖拽环绕 · 滚轮缩放
 
-## 自由高达（个人同人，仅本地）
+## 自由高达（个人同人）
 
-致敬 ZGMF-X10A Freedom 的个人练习作品（无翼版），**不进 GitHub Pages、不公开分发**（`npm run pages` 不会复制它）。几何体全部由 three.js 代码生成，不含官方模型或标志；造型以 `reference/freedom/sheet.webp` 参考图为准。
+致敬 ZGMF-X10A Freedom 的个人练习作品（无翼版），`npm run pages` 会同步构建并复制到 `docs/freedom.html` 与 `docs/freedom-film.html`。几何体全部由 three.js 代码生成，不含官方模型或标志；造型以 `reference/freedom/sheet.webp` 参考图为准。
 
 ```bash
 npm run build:freedom   # → teardown-out/dist/freedom-live.html 与 freedom-film.html
